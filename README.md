@@ -1,6 +1,8 @@
 ### Ahoj 👋
 
-Som študent inžinierskeho štúdia **umelej inteligencie** na [FEI TUKE](https://www.fei.tuke.sk/) v Košiciach. Zaujíma ma analýza dát a strojové učenie. Popri škole si píšem aplikácie, ktoré sám používam.
+Som študent inžinierskeho štúdia **Umelej inteligencie** na [FEI TUKE](https://www.fei.tuke.sk/) v Košiciach. 
+Zaujímam sa najmä o analýzu dát a strojové učenie. 
+Popri škole si píšem aplikácie, pre vlastnú potrebu.
 
 **Bakalárska práca:** *Pochopenie a príprava dát o pacientoch s Covid-19*. Fázy pochopenia a prípravy dát podľa metodiky CRISP-DM: prieskum, čistenie a transformácia dát o pacientoch a ich príprava na modelovanie.
 
